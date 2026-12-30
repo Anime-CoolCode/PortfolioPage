@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#000319" />
+  <title>Animesh Singh — Unity, AR &amp; Game Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Animesh Singh — Unity Developer, AR Prototype Engineer, and B.Tech IT student at IIIT Bhopal building interactive 3D games and simulation systems."
+  />
+  <meta property="og:title" content="Animesh Singh — Unity, AR &amp; Game Developer" />
+  <meta
+    property="og:description"
+    content="Interactive 3D games, AR diagnostic prototypes, and real-time Unity simulation systems."
+  />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2306091e'/%3E%3Cpath d='M32 14L50 50H40L32 33L24 50H14L32 14Z' fill='%23CBACF9'/%3E%3Ccircle cx='32' cy='46' r='3.5' fill='%2338BDF8'/%3E%3C/svg%3E"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Ambient Background Layers -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="spotlight spotlight-left" aria-hidden="true"></div>
+  <div class="spotlight spotlight-right" aria-hidden="true"></div>
+  <div class="spotlight spotlight-center" aria-hidden="true"></div>
+
+  <!-- Floating Glass Navbar -->
+  <header class="navbar-wrap">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a class="nav-link active" href="#about">About</a>
+      <a class="nav-link" href="#projects">Projects</a>
+      <a class="nav-link" href="#experience">Experience</a>
+      <a class="nav-link" href="#skills">Skills</a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <p class="hero-eyebrow">UNITY, AR &amp; SIMULATION SYSTEMS</p>
+        <h1 id="hero-title" class="hero-title">
+          Transforming Concepts into<br />
+          Interactive <span class="text-accent">Real-Time Experiences</span>
+        </h1>
+        <p class="hero-subtitle">
+          Hi! I’m <strong>Animesh Singh</strong>, a Unity &amp; AR Developer and B.Tech IT student at IIIT Bhopal, India.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn-magic">
+            <span class="btn-magic-inner">
+              <span>See my work</span>
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7" />
+                <path d="M7 7h10v10" />
+              </svg>
+            </span>
+          </a>
+          <a href="#contact" class="btn-ghost">
+            Get in touch
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <span class="meta-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open to Internships &amp; Collaborations
+          </span>
+          <span class="meta-sep" aria-hidden="true">•</span>
+          <span class="meta-text">Bhopal, India</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Bento Grid -->
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="container">
+        <h2 id="about-heading" class="sr-only">About Animesh Singh</h2>
+        <div class="bento-grid">
+          <!-- Large Featured Card -->
+          <article class="bento-card bento-featured reveal">
+            <div class="bento-media">
+              <img
+                src="assets/bento-space-app.jpg"
+                alt="3D space flight rocket assembly visualization representing Animesh's Unity simulation work"
+                loading="eager"
+              />
+              <div class="bento-media-fade" aria-hidden="true"></div>
+            </div>
+            <div class="bento-content">
+              <span class="card-tag">Unity &amp; C#</span>
+              <h3>I build interactive simulation systems, AR prototypes, and responsive 3D games.</h3>
+            </div>
+          </article>
+
+          <!-- Collaboration / Time Zone Card -->
+          <article class="bento-card bento-collab reveal">
+            <div class="globe-glow" aria-hidden="true">
+              <div class="globe-ring ring-1"></div>
+              <div class="globe-ring ring-2"></div>
+              <div class="globe-arc"></div>
+            </div>
+            <div class="bento-content">
+              <h3>Flexible with remote teams &amp; global game jams</h3>
+              <p class="card-desc">
+                Collaborated across countries with developers, artists, and audio designers using Unity Version Control &amp; Git.
+              </p>
+              <div class="chip-row">
+                <span class="mini-chip">India (IST)</span>
+                <span class="mini-chip">Remote</span>
+                <span class="mini-chip">Unity VCS</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tech Stack Card -->
+          <article class="bento-card bento-stack reveal">
+            <div class="stack-header">
+              <span class="muted-label">I constantly try to improve</span>
+              <h3>My tech stack</h3>
+            </div>
+            <div class="stack-columns" aria-label="Core technical stack">
+              <div class="stack-col">
+                <span class="stack-pill">C#</span>
+                <span class="stack-pill">Unity</span>
+                <span class="stack-pill">Java</span>
+                <span class="stack-pill">C++</span>
+              </div>
+              <div class="stack-col stack-col-offset">
+                <span class="stack-pill">Blender</span>
+                <span class="stack-pill">Git</span>
+                <span class="stack-pill">Figma</span>
+                <span class="stack-pill">DaVinci</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Education Card -->
+          <article class="bento-card bento-edu reveal">
+            <div class="edu-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c0 2 3 3 6 3s6-1 6-3v-5" />
+              </svg>
+            </div>
+            <div class="bento-content">
+              <span class="muted-label">Education · Ongoing</span>
+              <h3>Indian Institute of Information Technology, Bhopal</h3>
+              <p class="card-desc">B.Tech in Information Technology · Aug 2024 – May 2028</p>
+            </div>
+          </article>
+
+          <!-- Copy Email Card -->
+          <article class="bento-card bento-email reveal">
+            <div class="email-orbs" aria-hidden="true"></div>
+            <div class="bento-content email-content">
+              <h3>Want to build something together?</h3>
+              <button type="button" class="btn-copy" id="copy-email-btn" data-email="singh.animesh.tanwar@gmail.com">
+                <svg class="icon-sm" id="copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                </svg>
+                <span id="copy-email-label">Copy my email address</span>
+              </button>
+              <span class="email-hint">singh.animesh.tanwar@gmail.com</span>
+            </div>
+          </article>
+
+          <!-- Inside Scoop / Code Card -->
+          <article class="bento-card bento-code reveal">
+            <div class="bento-content">
+              <span class="muted-label mono">THE INSIDE SCOOP</span>
+              <h3>Optimizing real-time 3D gameplay loops</h3>
+            </div>
+            <pre class="code-preview" aria-label="Sample C sharp object pooling pattern"><code><span class="kw">public</span> GameObject <span class="fn">SpawnAsteroid</span>() {
+  <span class="kw">var</span> obj = _pool.<span class="fn">Get</span>();
+  obj.<span class="fn">SetActive</span>(<span class="bool">true</span>);
+  <span class="kw">return</span> obj; <span class="cm">// zero GC spike</span>
+}</code></pre>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 id="projects-heading" class="section-title">
+            A small selection of <span class="text-accent">recent projects</span>
+          </h2>
+          <p class="section-subtitle">
+            Shipped game jam titles and real-time Unity prototypes crafted under tight timelines.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Woids -->
+          <article class="project-card reveal">
+            <div class="project-visual">
+              <div class="project-visual-bg" aria-hidden="true"></div>
+              <div class="project-image-frame">
+                <img
+                  src="assets/project-woids.jpg"
+                  alt="Woids top-down 3D Unity space game featuring a glowing moon and asteroid field"
+                  loading="lazy"
+                />
+              </div>
+              <span class="project-badge">Ranked #445 / 3,498 Entries</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3>Woids</h3>
+                <span class="project-date">June 2026</span>
+              </div>
+              <p class="project-desc">
+                Co-developed a top-down 3D Unity game for <em>The Very Serious Juniper Dev Game Jam</em> in a 6-person remote team. Built player-controlled moon &amp; asteroid systems with object pooling and distance culling.
+              </p>
+
+              <div class="project-footer">
+                <div class="tech-pills" aria-label="Technologies used">
+                  <span class="tech-pill">C#</span>
+                  <span class="tech-pill">Unity 3D</span>
+                  <span class="tech-pill">Object Pooling</span>
+                  <span class="tech-pill">Unity VCS</span>
+                </div>
+                <button type="button" class="project-link" data-project="woids">
+                  <span>View Details</span>
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17L17 7" />
+                    <path d="M7 7h10v10" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Chaos Car -->
+          <article class="project-card reveal">
+            <div class="project-visual">
+              <div class="project-visual-bg alt" aria-hidden="true"></div>
+              <div class="project-image-frame">
+                <img
+                  src="assets/project-chaos-car.jpg"
+                  alt="Chaos Car Unity HTML5 arcade driving game with glowing neon drift trails"
+                  loading="lazy"
+                />
+              </div>
+              <span class="project-badge">48-Hour Game Jam · HTML5</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3>Chaos Car</h3>
+                <span class="project-date">Game Jam</span>
+              </div>
+              <p class="project-desc">
+                Engineered and deployed a complete Unity-based HTML5 game in 48 hours, featuring responsive player controls, dynamic camera system, optimized gameplay mechanics, and clean in-game UI.
+              </p>
+
+              <div class="project-footer">
+                <div class="tech-pills" aria-label="Technologies used">
+                  <span class="tech-pill">C#</span>
+                  <span class="tech-pill">Unity</span>
+                  <span class="tech-pill">HTML5 / WebGL</span>
+                  <span class="tech-pill">Game UI</span>
+                </div>
+                <button type="button" class="project-link" data-project="chaos-car">
+                  <span>View Details</span>
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17L17 7" />
+                    <path d="M7 7h10v10" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 id="experience-heading" class="section-title">
+            My <span class="text-accent">work experience</span>
+          </h2>
+          <p class="section-subtitle">
+            Hands-on internships shipping Unity simulation apps and real-time AR diagnostic prototypes.
+          </p>
+        </div>
+
+        <div class="experience-grid">
+          <!-- NextIn Labs -->
+          <article class="exp-card reveal">
+            <div class="exp-border-glow" aria-hidden="true"></div>
+            <div class="exp-inner">
+              <div class="exp-top">
+                <div class="exp-icon rocket" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" />
+                    <path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" />
+                    <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" />
+                    <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="exp-date">Feb – March 2026</span>
+                  <h3>Unity Developer Intern</h3>
+                  <p class="exp-company">NextIn Labs · Paid Internship</p>
+                </div>
+              </div>
+              <ul class="exp-bullets">
+                <li>Led end-to-end development of an interactive <strong>Space Flight Building Application</strong> using Unity &amp; C# in a 2-member team.</li>
+                <li>Built a modular <strong>drag-and-drop rocket assembly system</strong> enabling multi-stage configuration with real-time validation.</li>
+                <li>Integrated <strong>AI-generated flight sequences</strong> to visualize launch and ascent behavior with improved performance.</li>
+                <li>Delivered a complete, user-ready prototype within a <strong>3–10 minute interaction cycle</strong> with responsive UI/UX.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- FixedTech -->
+          <article class="exp-card reveal">
+            <div class="exp-border-glow alt" aria-hidden="true"></div>
+            <div class="exp-inner">
+              <div class="exp-top">
+                <div class="exp-icon ar" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z" />
+                    <path d="M12 12l8-4.5" />
+                    <path d="M12 12v9" />
+                    <path d="M12 12L4 7.5" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="exp-date">May – July 2025</span>
+                  <h3>Unity AR Developer Intern</h3>
+                  <p class="exp-company">FixedTech</p>
+                </div>
+              </div>
+              <ul class="exp-bullets">
+                <li>Developed <strong>2 key features</strong> for an AR-based diagnostic system using Unity and C#, reducing troubleshooting time.</li>
+                <li>Contributed to <strong>3 real-time AR projects</strong> identifying <strong>10+ unique vehicle components</strong> for IC and EV diagnostics.</li>
+                <li>Engineered interactive AR overlays, improving UI/UX with <strong>5+ designs using Figma</strong>.</li>
+                <li>Supported a prototype that reduced average diagnostic steps by an estimated <strong>20%</strong> in internal evaluation.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Additional Section -->
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 id="skills-heading" class="section-title">
+            Tools, skills &amp; <span class="text-accent">focus areas</span>
+          </h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <span class="skill-category mono">Languages</span>
+            <div class="skill-list">
+              <span class="stack-pill">C#</span>
+              <span class="stack-pill">Java</span>
+              <span class="stack-pill">C++</span>
+              <span class="stack-pill">C (Basic)</span>
+              <span class="stack-pill">HTML / CSS (Basic)</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <span class="skill-category mono">Developer Tools</span>
+            <div class="skill-list">
+              <span class="stack-pill">Unity</span>
+              <span class="stack-pill">Unity Version Control</span>
+              <span class="stack-pill">Git</span>
+              <span class="stack-pill">VS Code</span>
+              <span class="stack-pill">Visual Studio</span>
+              <span class="stack-pill">Eclipse</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <span class="skill-category mono">Creative Tools</span>
+            <div class="skill-list">
+              <span class="stack-pill">Blender</span>
+              <span class="stack-pill">DaVinci Resolve</span>
+              <span class="stack-pill">Figma</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <span class="skill-category mono">Interests &amp; Strengths</span>
+            <div class="skill-list">
+              <span class="stack-pill accent">Game Development</span>
+              <span class="stack-pill accent">3D Design</span>
+              <span class="stack-pill accent">Simulation Systems</span>
+              <span class="stack-pill">Team Collaboration</span>
+              <span class="stack-pill">Problem-Solving</span>
+              <span class="stack-pill">Communication</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact / Footer -->
+  <footer id="contact" class="footer">
+    <div class="footer-glow" aria-hidden="true"></div>
+    <div class="container">
+      <div class="cta-block reveal">
+        <h2 class="cta-title">
+          Ready to build your next <span class="text-accent">interactive</span><br />
+          project together?
+        </h2>
+        <p class="cta-subtitle">
+          Reach out to me today and let’s discuss Unity development, AR prototypes, or game jam collaborations.
+        </p>
+
+        <div class="cta-actions">
+          <a href="mailto:singh.animesh.tanwar@gmail.com" class="btn-magic">
+            <span class="btn-magic-inner">
+              <span>Let’s get in touch</span>
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7" />
+                <path d="M7 7h10v10" />
+              </svg>
+            </span>
+          </a>
+          <a href="tel:+917021835118" class="btn-ghost">+91-7021835118</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">© <span id="year">2026</span> Animesh Singh</p>
+        <div class="social-links" aria-label="Social links">
+          <a
+            href="https://github.com/Anime-CoolCode"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-btn"
+            aria-label="GitHub"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z" />
+            </svg>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/Animesh"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-btn"
+            aria-label="LinkedIn"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+            </svg>
+          </a>
+          <a
+            href="mailto:singh.animesh.tanwar@gmail.com"
+            class="social-btn"
+            aria-label="Email"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="16" x="2" y="4" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible Project Details Modal -->
+  <dialog id="project-modal" class="project-modal" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 6 6 18" />
+          <path d="m6 6 12 12" />
+        </svg>
+      </button>
+      <div class="modal-media">
+        <img id="modal-image" src="" alt="" />
+      </div>
+      <div class="modal-content">
+        <span id="modal-badge" class="card-tag"></span>
+        <h3 id="modal-title"></h3>
+        <p id="modal-meta" class="muted-label"></p>
+        <ul id="modal-bullets" class="exp-bullets"></ul>
+        <div id="modal-tags" class="tech-pills"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
